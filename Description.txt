@@ -1,0 +1,25 @@
+Website Summary
+Name: Eason (BingXian) Xie
+
+Link: https://2426-bingxianxie.github.io/Portfolio-website
+
+Styling & Customization 
+For my portfolio website, I created three main customizations to meet the 
+assignment requirements. First, I used custom fonts from Google Fonts - specifically 
+'Inter' for regular text and 'JetBrains Mono' for my logo, which gives the site a
+modern and professional look. Second, I designed a complete color scheme 
+using dark gray ( #1e293b) as my primary text color, blue (#2563eb) for clickable
+links and buttons, and various shades of gray for backgrounds and lighter text. 
+I set these up as CSS variables so they stay consistent throughout the website. 
+Third, I built an advanced layout system using CSS Grid and Flexbox with custom 
+margins and padding everywhere - for example, my about section uses a two-column 
+grid layout ( 2fr 1fr), my navigation menu has specific spacing between items with 
+bullet points, and all my sections have generous padding to make everything easy 
+to read. As bonus features, I also added smooth animations that make cards slide 
+up when you scroll to them, hover effects that lift buttons and cards slightly 
+when you move your mouse over them (using translateY transforms), gradient 
+backgrounds on my page headers that blend two shades of blue, a shadow system 
+with three levels (sm, md, lg) that creates depth by making cards 
+appear to float above the page, and custom badges to label my technical skills 
+and project status. All of these customizations work together to create a clean, 
+professional website that looks good on both desktop and mobile devices.
